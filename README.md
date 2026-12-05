@@ -4,7 +4,7 @@ A set of three n8n workflows that help a small shop run its social media. They w
 
 This is a portfolio project. The shop is an invented barbershop, and all names, prices, hours and comments are made up. I built it to practice real automation design: triggers, AI steps, error handling and a human approval step.
 
-Demo video: PASTE-YOUR-LOOM-LINK-HERE
+[Demo video](https://www.loom.com/share/b1ebd98942994058af133bab86f22c81)
 
 ## The problem
 
